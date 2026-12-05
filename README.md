@@ -1,6 +1,6 @@
 # Residential PV-Battery Dispatch Under Dynamic Operating Envelopes: Empirical Benchmark & Verifiable Release
 
-> **Manuscript Status:** Companion empirical verification and cryptographic source-escrow repository for a manuscript currently under peer review at *IEEE Transactions on Smart Grid*.
+> **Manuscript Status:** Companion empirical verification and cryptographic source-escrow repository for a manuscript currently under peer review .
 >
 > **Zero-Key Reproducibility:** Anyone can audit all **174 held-out solar homes**, **467,712 half-hourly physical meter steps**, **five-component cost identities**, **Holm–Bonferroni / Bootstrap statistical tests**, and **publication figures** in ~10 seconds via `python verify_benchmark.py` — no decryption key required.
 
