@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "bundle_file": "core_solver_bundle.aes256",
+  "cipher": "AES-256-GCM",
+  "kdf": "PBKDF2-HMAC-SHA256",
+  "kdf_iterations": 600000,
+  "format_magic": "DOESRC01",
+  "salt_bytes": 16,
+  "nonce_bytes": 12,
+  "file_count": 21,
+  "plaintext_tar_gz_bytes": 117083,
+  "plaintext_tar_gz_sha256": "5f4ab3fd596a66081e7dcc81a556a52c103145b5613dfad5a6636cc5ffaddc00",
+  "ciphertext_bytes": 117135,
+  "ciphertext_sha256": "bd5567ed1ec87b36ee8a7dd8186744c9b278d112797969b7540e01dc2c49a4d7",
+  "created_utc": "2026-12-05T08:55:24Z",
+  "escrow_note": "Cryptographic pre-acceptance commitment of the reference controller source archive. Upon manuscript acceptance (or with the confidential editorial review passphrase), run `python unlock_source.py --passphrase <KEY>` to decrypt and verify exact SHA-256 byte identity against `plaintext_tar_gz_sha256`."
+}

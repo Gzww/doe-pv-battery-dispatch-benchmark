@@ -1,0 +1,106 @@
+{
+  "schema_version": "timing_delay_sensitivity_v1",
+  "calibration_source": "OPSD 15-min residential smart-meter measurements (186,905 intervals, 3 solar homes)",
+  "empirical_load_rel_amp": 0.2043,
+  "empirical_pv_rel_amp": 0.1241,
+  "substeps_per_30m": 6,
+  "substep_minutes": 5,
+  "total_5min_substeps_per_controller": 2806272,
+  "baseline_30m_proposed_mean_cost_aud_d": 2.63914685191415,
+  "baseline_30m_open_loop_mean_cost_aud_d": 3.0972437981753207,
+  "baseline_30m_mean_feedback_saving_aud_d": 0.4580969462611705,
+  "regimes_5min_plant": {
+    "open_loop": {
+      "cost_median_aud_d": 2.8216710657517563,
+      "cost_mean_aud_d": 4.011668553679891,
+      "viol_mean_kwh_d": 0.27223162384150645,
+      "viol_p95_median_kwh_d": 0.7288092078581518,
+      "viol_cvar95_median_kwh_d": 1.2845176262545897,
+      "curt_mean_kwh_d": 5.030626703779789
+    },
+    "lag0": {
+      "cost_median_aud_d": 1.93686051559161,
+      "cost_mean_aud_d": 3.037147817797555,
+      "viol_mean_kwh_d": 0.16276401667722537,
+      "viol_p95_median_kwh_d": 0.03526660667476945,
+      "viol_cvar95_median_kwh_d": 0.4605269445046127,
+      "curt_mean_kwh_d": 4.236514700580018,
+      "vs_open_loop_5m": {
+        "n": 174,
+        "wins": 174,
+        "ties": 0,
+        "losses": 0,
+        "win_rate_pct": 100.0,
+        "median_diff": 0.9453955425240816,
+        "mean_diff": 0.9745207358823353,
+        "ci95_low": 0.8964908694586196,
+        "ci95_high": 1.0563690841518325,
+        "p_wilcoxon": 2.6384226424844427e-30,
+        "retained_fraction_of_30m_gain_pct": 212.73
+      }
+    },
+    "filter1m": {
+      "cost_median_aud_d": 2.057248045853526,
+      "cost_mean_aud_d": 3.214425529956073,
+      "viol_mean_kwh_d": 0.18172816452510224,
+      "viol_p95_median_kwh_d": 0.17011521534916174,
+      "viol_cvar95_median_kwh_d": 0.6010151934872785,
+      "curt_mean_kwh_d": 4.2805011438777,
+      "vs_open_loop_5m": {
+        "n": 174,
+        "wins": 174,
+        "ties": 0,
+        "losses": 0,
+        "win_rate_pct": 100.0,
+        "median_diff": 0.7817885358504143,
+        "mean_diff": 0.7972430237238172,
+        "ci95_low": 0.7327938187184772,
+        "ci95_high": 0.8643822271085563,
+        "p_wilcoxon": 2.6384226424844427e-30,
+        "retained_fraction_of_30m_gain_pct": 174.03
+      }
+    },
+    "delay5m": {
+      "cost_median_aud_d": 2.7840503220977952,
+      "cost_mean_aud_d": 3.939662544723409,
+      "viol_mean_kwh_d": 0.2548114622080085,
+      "viol_p95_median_kwh_d": 0.5193551618899107,
+      "viol_cvar95_median_kwh_d": 1.13281751254953,
+      "curt_mean_kwh_d": 4.426702644416992,
+      "vs_open_loop_5m": {
+        "n": 174,
+        "wins": 113,
+        "ties": 0,
+        "losses": 61,
+        "win_rate_pct": 64.94,
+        "median_diff": 0.042608849487932865,
+        "mean_diff": 0.0720060089564819,
+        "ci95_low": 0.04390585453706219,
+        "ci95_high": 0.10063167575363773,
+        "p_wilcoxon": 9.517524734666508e-07,
+        "retained_fraction_of_30m_gain_pct": 15.72
+      }
+    },
+    "delay15m": {
+      "cost_median_aud_d": 3.0872402188805106,
+      "cost_mean_aud_d": 4.330917099341522,
+      "viol_mean_kwh_d": 0.2989655472664782,
+      "viol_p95_median_kwh_d": 0.7997237488403985,
+      "viol_cvar95_median_kwh_d": 1.435203616891168,
+      "curt_mean_kwh_d": 4.4934257146799315,
+      "vs_open_loop_5m": {
+        "n": 174,
+        "wins": 2,
+        "ties": 0,
+        "losses": 172,
+        "win_rate_pct": 1.15,
+        "median_diff": -0.27584203614059666,
+        "mean_diff": -0.3192485456616312,
+        "ci95_low": -0.3513368602588264,
+        "ci95_high": -0.28807190545412176,
+        "p_wilcoxon": 5.4504762360489594e-30,
+        "retained_fraction_of_30m_gain_pct": -69.69
+      }
+    }
+  }
+}

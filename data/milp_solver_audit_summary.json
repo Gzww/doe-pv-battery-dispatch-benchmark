@@ -1,0 +1,114 @@
+{
+  "schema_version": "milp_solver_audit_v1",
+  "audit_window": [
+    "2013-01-14",
+    "2013-01-20"
+  ],
+  "n_feeders": 8,
+  "audited_sites": [
+    257,
+    76,
+    149,
+    54,
+    106,
+    10,
+    231,
+    33
+  ],
+  "scenario_budget_K": 32,
+  "horizon_steps": 16,
+  "milp_binary_variables": 47,
+  "total_audit_steps": 2688,
+  "exact_zero_gap_steps_le_1e8": 2653,
+  "exact_zero_gap_pct": 98.69791666666667,
+  "dual_simplex_vs_ipm_max_abs_diff_aud": 1.3769749784842134e-09,
+  "closed_loop_lp_mean_aud_d": 4.097896009332859,
+  "closed_loop_milp_mean_aud_d": 4.098462417704969,
+  "lp_solve_mean_ms": 9.980311086278128,
+  "lp_solve_p95_ms": 12.56394000884029,
+  "lp_solve_max_ms": 16.9607999996515,
+  "milp_solve_mean_ms": 41.86846302080279,
+  "milp_solve_p95_ms": 108.39084500039463,
+  "milp_solve_max_ms": 314.0356000076281,
+  "milp_over_lp_mean_speedup": 4.195106010108994,
+  "milp_over_lp_p95_speedup": 8.627138057339355,
+  "milp_over_lp_max_speedup": 18.515376634007872,
+  "simultaneous_charge_discharge_steps": 0,
+  "full_benchmark_verified_rollouts": 12180,
+  "full_benchmark_verified_steps": 32739840,
+  "full_benchmark_failed_steps": 0,
+  "per_feeder_site": [
+    {
+      "site": 257,
+      "feeder": 0,
+      "cost_lp_aud_per_day": 7.307567902443372,
+      "cost_milp_aud_per_day": 7.307759522412475,
+      "lp_mean_ms": 9.936615476319622,
+      "milp_mean_ms": 40.16347410721383,
+      "max_step_gap_aud": 0.0015245064776523432
+    },
+    {
+      "site": 76,
+      "feeder": 1,
+      "cost_lp_aud_per_day": 0.7759896553948836,
+      "cost_milp_aud_per_day": 0.7765738304519655,
+      "lp_mean_ms": 9.893458333256907,
+      "milp_mean_ms": 39.80639761963781,
+      "max_step_gap_aud": 0.0018879979102836009
+    },
+    {
+      "site": 149,
+      "feeder": 2,
+      "cost_lp_aud_per_day": 1.5426741568167082,
+      "cost_milp_aud_per_day": 1.5431111172105945,
+      "lp_mean_ms": 9.808000297631398,
+      "milp_mean_ms": 48.41518392861742,
+      "max_step_gap_aud": 0.0022151556282301588
+    },
+    {
+      "site": 54,
+      "feeder": 3,
+      "cost_lp_aud_per_day": 2.5707258434190554,
+      "cost_milp_aud_per_day": 2.5737063566233886,
+      "lp_mean_ms": 9.886355952923102,
+      "milp_mean_ms": 41.93300833287053,
+      "max_step_gap_aud": 0.0030054964878023505
+    },
+    {
+      "site": 106,
+      "feeder": 4,
+      "cost_lp_aud_per_day": 4.011615947449035,
+      "cost_milp_aud_per_day": 4.0135272893564675,
+      "lp_mean_ms": 9.709663689916072,
+      "milp_mean_ms": 38.41006011896839,
+      "max_step_gap_aud": 0.0066465096375276644
+    },
+    {
+      "site": 10,
+      "feeder": 5,
+      "cost_lp_aud_per_day": 0.4874646438982952,
+      "cost_milp_aud_per_day": 0.48746549183132215,
+      "lp_mean_ms": 9.961267559187295,
+      "milp_mean_ms": 39.80092380931767,
+      "max_step_gap_aud": 7.216184827418815e-05
+    },
+    {
+      "site": 231,
+      "feeder": 6,
+      "cost_lp_aud_per_day": 3.528572453562091,
+      "cost_milp_aud_per_day": 3.528793711836861,
+      "lp_mean_ms": 10.197026190542688,
+      "milp_mean_ms": 44.502670238086594,
+      "max_step_gap_aud": 0.0005082396330953198
+    },
+    {
+      "site": 33,
+      "feeder": 7,
+      "cost_lp_aud_per_day": 12.558557471679432,
+      "cost_milp_aud_per_day": 12.556762021916681,
+      "lp_mean_ms": 10.450101190447944,
+      "milp_mean_ms": 41.91598601171011,
+      "max_step_gap_aud": 0.000557326380502321
+    }
+  ]
+}

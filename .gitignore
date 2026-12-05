@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+unlocked_source/
+verified_outputs/
+*PASSPHRASE*
+*SECRET*

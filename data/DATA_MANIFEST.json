@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "benchmark_scope": {
+    "dataset": "Ausgrid Residential Solar Homes (3-year half-hourly panel, 2010-07 to 2013-06)",
+    "total_feeders": 8,
+    "development_sites": 75,
+    "held_out_sites": 174,
+    "evaluation_blocks_per_site": 8,
+    "days_per_block": 7,
+    "evaluation_days_per_site": 56,
+    "half_hourly_steps_per_site": 2688,
+    "total_held_out_site_steps": 467712,
+    "representative_site_id": 33,
+    "representative_feeder_id": 7,
+    "representative_window": [
+      "2013-01-17 00:00:00",
+      "2013-01-18 23:30:00"
+    ]
+  },
+  "plant_and_tariff_parameters": {
+    "dt_hours": 0.5,
+    "horizon_steps": 16,
+    "pv_capacity_kwp": 6.6,
+    "battery_capacity_kwh": 10.0,
+    "soc_min_kwh": 1.0,
+    "soc_max_kwh": 9.0,
+    "soc_init_kwh": 5.0,
+    "inverter_p_max_kw": 5.0,
+    "eta_charge": 0.95,
+    "eta_discharge": 0.95,
+    "tou_peak_aud_kwh": 0.5423,
+    "tou_offpeak_aud_kwh": 0.2695,
+    "fit_export_aud_kwh": 0.05,
+    "import_violation_penalty_aud_kwh": 5.423,
+    "cycle_degradation_aud_kwh": 0.09803921568627451
+  },
+  "statistical_protocol": {
+    "paired_test": "Two-sided Wilcoxon signed-rank test (zero_method='wilcox')",
+    "multiple_testing": "Step-down Holm-Bonferroni family-wise error control (alpha = 0.05)",
+    "bootstrap_resamples": 10000,
+    "bootstrap_rng_seed": 20261130
+  },
+  "files_sha256": {
+    "feeder_evening_impact.json": "9ba39fd37f8b2aa9848492263b4741b95c63c2f01a92b713e2a91f03bda7281f",
+    "holdout_174_daily_violations.npz": "8a348f1e18d497e807888f50ebf6c3cf202973a1237a6273f41507a931ab5e53",
+    "holdout_174_physical_steps.npz": "7c50f7daf837f3f4e2c53132a1368b5345297a4447020da2fc4401d173f8a44a",
+    "holdout_174_site_metrics.csv": "9d9edc84c8ef08adeab1f19a0b871442320ce884bdf713692cd51ad7a3dab0d3",
+    "loose_doe_174_site_metrics.csv": "50457194cabb21a20929d25e01df64642444b404c0a9139063bb3a4b180256e4",
+    "milp_solver_audit_summary.json": "a152d944efd508974c305e46dbdfbcd9e16e1d2310f5963addd6e3c90c951807",
+    "scenario_budget_frontier.csv": "13e1d12efe8e5115aed300e61a748a152a599dd05cd21ca6f2542fe2cac99c6d",
+    "site33_48h_rollout_steps.csv": "ef1b60856d71f6341affc166d2248d89026f47fd503f9b1ad63a5d3111228988",
+    "timing_delay_sensitivity.json": "468bae734cadc37bf6a04019a1255f987e95ed4fc1c3719c8e348bba5b68602b"
+  }
+}
